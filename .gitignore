@@ -1,0 +1,22 @@
+# Vivado generated project and run files (rebuild with create_project.tcl)
+vivado/
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.gen/
+*.srcs/
+*.xpr
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+webtalk*
+xsim.dir/
+*.pb
+# GHDL
+*.cf
+*.o
+*.ghw
